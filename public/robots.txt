@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kalaizer.github.io/nextform/sitemap.xml
+Sitemap: https://nextform-nine.vercel.app/sitemap.xml
